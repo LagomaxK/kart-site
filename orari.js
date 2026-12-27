@@ -1,11 +1,10 @@
-lun = 'Chiuso';
-mar = 'Chiuso';
-mer = 'Chiuso';
-gio = 'Chiuso';
-ven = 'Chiuso';
-sab = '10:00 - 12:00  14:00 - 17:00';
-dom = '10:00 - 12:00  14:00 - 17:00';
-prenotazione = 'chiamare almeno due ore prima';
+lun = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
+mar = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
+mer = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
+gio = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
+ven = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
+sab = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
+dom = 'chiamare con un preavviso almeno due ore prima 14:00 - 17:00';
 
 
 
